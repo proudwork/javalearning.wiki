@@ -3,7 +3,7 @@
    1) printNumbers Print numbers 1 through 10 using for loop
 
 3) Write a another class called Logic
-    Call the methodp rintNumbers
+    Call the method printNumbers
 
 4) Modify the method to printNumbers of Math class to take an int value
    Now change logic to print numbers from 1 through given number, now lets say the given number is 20, method should print from 1 to 20.
